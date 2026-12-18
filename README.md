@@ -4,7 +4,7 @@
 
 ## 下载使用
 
-前往 [Releases](https://github.com/liuzhuanxueyu/QingJi/releases/latest) 下载 **轻记便签-绿色便携版.zip**，完整解压后双击 `轻记便签.exe` 即可。
+前往 [Releases](https://github.com/liuzhuanxueyu/QingJi/releases/latest) 下载 **QingJi-Portable-v1.0.0.zip**，完整解压后打开 `轻记便签` 文件夹，双击 `轻记便签.exe` 即可。
 
 - 不需要安装 .NET 或 SQLite（使用 Windows 自带的 .NET Framework 4.x 与 `winsqlite3.dll`）。
 - 首次运行如果被 SmartScreen 提示，点「更多信息 → 仍要运行」即可。
