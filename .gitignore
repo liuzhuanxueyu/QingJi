@@ -1,0 +1,14 @@
+# 构建产物与生成物
+release/
+src/release/
+_test/
+*.zip
+src/assets/welcome_raw.png
+src/assets/icon_preview.png
+
+# 运行期日志与临时文件
+*.log
+*.tmp
+.vs/
+bin/
+obj/
